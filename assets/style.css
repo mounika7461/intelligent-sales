@@ -1,0 +1,68 @@
+/* Main Background */
+.stApp {
+    background-color: #f4f7fb;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #0f172a;
+}
+
+section[data-testid="stSidebar"] * {
+    color: white !important;
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: #0f172a;
+    font-weight: 700;
+}
+
+/* Metric Cards */
+div[data-testid="metric-container"] {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Dataframes */
+[data-testid="stDataFrame"] {
+    background: white;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+/* Buttons */
+.stButton > button {
+    background: #2563eb;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    height: 45px;
+    width: 100%;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background: #1d4ed8;
+}
+
+/* Success Boxes */
+.stSuccess {
+    border-radius: 12px;
+}
+
+/* Info Boxes */
+.stAlert {
+    border-radius: 12px;
+}
+
+/* Charts */
+.js-plotly-plot {
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
